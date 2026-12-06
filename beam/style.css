@@ -1,0 +1,42 @@
+/* Farloh dark: deep navy, orange accent, soft blue. */
+:root {
+  --bg: #070B1A;
+  --panel: #0E1630;
+  --edge: #1E2A50;
+  --text: #FFFFFF;
+  --text2: #AAB6D3;
+  --accent: #FF9F43;
+  --accent2: #4FC3F7;
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0;
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(1200px 500px at 50% -200px, #12204a 0%, var(--bg) 70%) no-repeat, var(--bg);
+}
+main { max-width: 760px; margin: 0 auto; padding: 40px 22px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+header img { width: 64px; height: 64px; border-radius: 16px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+h1 .accent { color: var(--accent); }
+.sub { color: var(--text2); margin: 2px 0 0; font-size: 15px; }
+h2 { font-size: 20px; margin: 34px 0 8px; color: var(--accent); }
+p, li { color: #E4E9F7; }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+a { color: var(--accent2); }
+.card {
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  padding: 18px 20px;
+  margin: 14px 0;
+}
+.card a.app { display: flex; align-items: center; gap: 14px; text-decoration: none; color: var(--text); }
+.card a.app img { width: 52px; height: 52px; border-radius: 12px; }
+.card .name { font-weight: 700; font-size: 18px; }
+.card .what { color: var(--text2); font-size: 14px; }
+.summary { border-left: 4px solid var(--accent); }
+footer { margin-top: 48px; color: var(--text2); font-size: 14px; }
