@@ -13,7 +13,7 @@
     <img src="icon.png" alt="Farloh Beam icon">
     <div>
       <h1>Farloh <span class="accent">Beam</span></h1>
-      <p class="sub">Privacy Policy · Last updated 7 December 2026 (Cast, Announce and Sleep Sounds added)</p>
+      <p class="sub">Privacy Policy · Last updated 8 December 2026 (Baby Monitor added)</p>
     </div>
   </header>
 
@@ -28,7 +28,8 @@
   <p>Farloh Beam (app ID <code>com.farloh.beam</code>) lets you play the sound from your Android phone, tablet or
     TV on Wi-Fi speakers in your home, such as Sonos speakers and DLNA/UPnP devices (for example many smart TVs and
     AV receivers), and Chromecast / Google Cast devices. It can also play Sleep Sounds (rain, ocean, fan and
-    other relaxing noise), which the app generates itself on your device.</p>
+    other relaxing noise), which the app generates itself on your device, and work as a simple Baby Monitor
+    between two devices on the same Wi-Fi.</p>
 
   <h2>What the app accesses, and why</h2>
   <ul>
@@ -36,11 +37,18 @@
       prompt, the app picks up the sound that other apps are playing ("audio playback capture") so it can send it
       to your speakers. The app does not capture or record what is on your screen, only the sound.</li>
     <li><strong>The "record audio" permission.</strong> Android requires this permission for audio playback capture.
-      The same permission covers the microphone, which Farloh Beam uses <em>only</em> for Announce (below).</li>
+      The same permission covers the microphone, which Farloh Beam uses <em>only</em> for Announce and Baby Monitor (below).</li>
     <li><strong>Microphone, for Announce (optional).</strong> Only while you hold the Announce button, the app
       picks up your voice from the microphone and plays it live on the speakers you are beaming to. It is not
       recorded, saved or sent anywhere else, and the microphone switches off as soon as you let go or leave the
       app. Android shows its microphone indicator while it is on.</li>
+    <li><strong>Microphone, for Baby Monitor (optional).</strong> When you choose "This is the nursery device",
+      the app listens through that device's microphone continuously until you press Stop, and streams the
+      sound live over your Wi-Fi to parent devices. Parents need the 6-digit code shown on the nursery device,
+      which changes every time the monitor starts. The sound is not recorded, saved or sent to the internet.
+      Android shows its microphone indicator and a notification the whole time it is listening. A parent
+      device running the app measures how loud the sound is, on the device itself, only to decide when to
+      alert you; that measurement is not stored.</li>
     <li><strong>Your local network.</strong> The app searches your Wi-Fi network for compatible speakers and streams
       the sound directly to the speakers you choose.</li>
     <li><strong>"Listen on phones" (optional).</strong> When you turn this on, the app serves a small web page on
@@ -54,19 +62,20 @@
       with third parties; neither the developer nor users can turn it off. See
       <a href="https://developers.google.com/cast/docs/android_sender/data_disclosure">Google's Cast data
       disclosure</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
-    <li><strong>Notifications.</strong> While the app is sending sound, Android shows a notification with a Stop
-      button.</li>
+    <li><strong>Notifications.</strong> While the app is sending or receiving sound, Android shows a notification
+      with a Stop button. On a Baby Monitor parent device, the app also uses notifications to alert you to noise
+      or a lost connection.</li>
   </ul>
 
   <h2>What happens to that information</h2>
   <ul>
-    <li>Sound, including your voice during Announce, goes only from your device to the speakers you select, and to
-      devices that open your listening link, over your local network, while you are using the feature. It is not
+    <li>Sound, including your voice during Announce and the nursery sound during Baby Monitor, goes only from your device to the speakers you select, and to
+      devices that open your listening link or connect with your Baby Monitor code, over your local network, while you are using the feature. It is not
       recorded or saved.</li>
     <li>The developer receives no data at all. Apart from Google's Cast usage data described above, nothing is
       sent to the internet or to any third party.</li>
     <li>The app has no accounts, no sign-in, no advertising, no analytics and no tracking.</li>
-    <li>The only things stored are your settings (text size, theme, sound and Sleep Sounds settings, your last-used
+    <li>The only things stored are your settings (text size, theme, sound, Sleep Sounds and Baby Monitor alert settings, your last-used
       speakers, and each speaker's
       delay setting), kept on your device. Uninstalling the app removes them.</li>
   </ul>
@@ -77,7 +86,9 @@
     they would from any other music app; how those speakers handle it is up to their manufacturer.</p>
 
   <h2>Children</h2>
-  <p>The app is not directed at children under 13 and collects no personal information from anyone.</p>
+  <p>The app is not directed at children under 13 and collects no personal information from anyone. Baby
+    Monitor is used by parents and carers; the sound from the nursery is never recorded or stored.</p>
+  <p>Baby Monitor is not a medical device and does not replace checking on a child in person.</p>
 
   <h2>Changes to this policy</h2>
   <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
